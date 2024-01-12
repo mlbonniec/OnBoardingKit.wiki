@@ -4,11 +4,11 @@ This protocol refers to the main configuration of the OnBoarding view. It contai
 
 | Property | Type | Optional | Default value | Description |
 | -------- | ---- | -------- | ------------- | ----------- |
-| `image` | `ImageStyle` | Yes | `nil` | The top image, usually the application icon, or a banner. |
+| `image` | [`ImageStyle`](#imagestyle-enum) | Yes | `nil` | The top image, usually the application icon, or a banner. |
 | `title` | `Text` | No | - | The main title of the view. |
 | `description` | `Text` | Yes | `nil` | A small text describing the your application. |
-| `features` | `[Feature]` | Yes | `[]` | A list of features available in your application. |
-| `notice` | `Notice` | Yes | `nil` | The bottom text notice. |
+| `features` | [`[Feature]`](#feature-struct) | Yes | `[]` | A list of features available in your application. |
+| `notice` | [`Notice`](#notice-struct) | Yes | `nil` | The bottom text notice. |
 | `button` | `Text` | No | - | The text inside the bottom button. |
 
 ##  `ImageStyle` enum
