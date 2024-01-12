@@ -1,6 +1,7 @@
 ## `OnBoarding` protocol
 
-This protocol refers to the main configuration of the OnBoarding view. It contains all the elements that'll be displayed on the view.
+This protocol refers to the main configuration of the OnBoarding view. It contains all the elements that'll be displayed on the view.  
+To create an on boarding view, you've to create a struct that conforms to the `OnBoarding` protocol.
 
 | Property | Type | Optional | Default value | Description |
 | -------- | ---- | -------- | ------------- | ----------- |
