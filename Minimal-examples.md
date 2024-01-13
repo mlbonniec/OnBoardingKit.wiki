@@ -1,0 +1,99 @@
+Here are some minimal examples that you can use.
+
+## Image styles
+Some examples about the different image style.
+
+### Banner
+
+Here's a banner style with a 1.5 aspect ratio.
+
+```swift
+struct ScrollViewOnBoarding: OnBoarding {
+  var image: ImageStyle? {
+    .banner(Image("YOUR_IMAGE"), 1.5)
+  }
+
+  var title: Text {
+    Text("Welcome")
+  }
+
+  var button: Text {
+    Text("Continue")
+  }
+}
+```
+
+### Icon
+
+Here's an icon style with a system image. You can of course use a custom image.
+
+```swift
+struct ScrollViewOnBoarding: OnBoarding {
+  var image: ImageStyle? {
+    .icon(Image(systemName: "app.fill"))
+  }
+
+  var title: Text {
+    Text("Welcome")
+  }
+
+  var button: Text {
+    Text("Continue")
+  }
+}
+```
+
+## Notice
+
+### Without link
+```swift
+struct ScrollViewOnBoarding: OnBoarding {
+  var image: ImageStyle? {
+    .banner(Image("YOUR_IMAGE"), 1.5)
+  }
+
+  var title: Text {
+    Text("Welcome")
+  }
+
+  var notice: Notice? {
+    Notice(
+      icon: Image(systemName: "desktopcomputer"),
+      text: Text("This project is open-source, and you can contribute to it."),
+      linkTitle: Text("Learn more..."),
+      link: URL(string: "https://github.com/mlbonniec/OnBoardingKit")
+    )
+  }
+
+  var button: Text {
+    Text("Continue")
+  }
+}
+```
+
+### With link
+### Without link
+```swift
+struct ScrollViewOnBoarding: OnBoarding {
+  var image: ImageStyle? {
+    .banner(Image("YOUR_IMAGE"), 1.5)
+  }
+
+  var title: Text {
+    Text("Welcome")
+  }
+
+  var notice: Notice? {
+    Notice(
+      icon: Image(systemName: "desktopcomputer"),
+      text: Text("This project is open-source, and you can contribute to it."),
+      linkTitle: Text("Learn more..."),
+      link: URL(string: "https://github.com/mlbonniec/OnBoardingKit")
+    )
+  }
+
+  var button: Text {
+    Text("Continue")
+  }
+}
+```
