@@ -46,6 +46,9 @@ struct ScrollViewOnBoarding: OnBoarding {
 ## Notice
 
 ### Without link
+
+The notice will only be displayed with an icon and a description.
+
 ```swift
 struct ScrollViewOnBoarding: OnBoarding {
   var image: ImageStyle? {
@@ -60,8 +63,6 @@ struct ScrollViewOnBoarding: OnBoarding {
     Notice(
       icon: Image(systemName: "desktopcomputer"),
       text: Text("This project is open-source, and you can contribute to it."),
-      linkTitle: Text("Learn more..."),
-      link: URL(string: "https://github.com/mlbonniec/OnBoardingKit")
     )
   }
 
@@ -72,7 +73,9 @@ struct ScrollViewOnBoarding: OnBoarding {
 ```
 
 ### With link
-### Without link
+
+The notice will be displayed with an icon, a description and a clickable link.
+
 ```swift
 struct ScrollViewOnBoarding: OnBoarding {
   var image: ImageStyle? {
