@@ -23,8 +23,22 @@ This enum refers to the style of the image. Values contains one or two parameter
 
 ## `Feature` struct
 
-*Todo*
+This struct represent a row in the features list. 
+
+| Property | Type | Optional | Default value | Description |
+| -------- | ---- | -------- | ------------- | ----------- |
+| `image` | `Image` | Yes | `nil` | The icon on the left side of the text. |
+| `label` | `Text` | Yes | `nil` | A bold text representing the feature title. |
+| `description` | `Text` | No | - | The feature text description. |
 
 ## `Notice` struct
 
-*Todo*
+This struct represent the bottom notice just on top of the button.
+
+| Property | Type | Optional | Default value | Description |
+| -------- | ---- | -------- | ------------- | ----------- |
+| `icon` | `Image` | Yes | `nil` | The icon on the top of the text. |
+| `text` | `Text` | No | - | The notice text. |
+| `linkTitle` | `Text` | Yes | `nil` | The displayed text for the link. |
+| `link` | `URL` | Yes | `nil` | The redirection link. |
+
