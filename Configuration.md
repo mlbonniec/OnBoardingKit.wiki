@@ -39,6 +39,14 @@ This struct represent the bottom notice just on top of the button.
 | -------- | ---- | -------- | ------------- | ----------- |
 | `icon` | `Image` | Yes | `nil` | The icon on the top of the text. |
 | `text` | `Text` | No | - | The notice text. |
-| `linkTitle` | `Text` | Yes | `nil` | The displayed text for the link. |
-| `link` | `URL` | Yes | `nil` | The redirection link. |
+| `link` | [`Notice`](#notice) | Yes | `nil` | The redirection link. |
+
+## `Link` struct
+
+This struct represent the bottom notice link.
+
+| Property | Type | Optional | Default value | Description |
+| -------- | ---- | -------- | ------------- | ----------- |
+| `title` | `Text` | No | - | The url display text. |
+| `url` | `URL` | Yes | `nil` | The redirection URL. *Note that the property is optional only to allow you to use the `URL?(String)` constructor* |
 
