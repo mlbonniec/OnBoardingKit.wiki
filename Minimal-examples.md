@@ -90,8 +90,10 @@ struct ScrollViewOnBoarding: OnBoarding {
     Notice(
       icon: Image(systemName: "desktopcomputer"),
       text: Text("This project is open-source, and you can contribute to it."),
-      linkTitle: Text("Learn more..."),
-      link: URL(string: "https://github.com/mlbonniec/OnBoardingKit")
+      link: Link(
+        title: Text("Learn more..."),
+        url: URL(string: "https://github.com/mlbonniec/OnBoardingKit")
+      )
     )
   }
 
