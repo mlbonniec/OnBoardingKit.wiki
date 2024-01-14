@@ -4,6 +4,8 @@ The goal of this library is to allow Swift developers to create OnBoarding views
 ![Cover](https://github.com/mlbonniec/OnBoardingKit/assets/29955402/60750e35-7536-4abb-82f2-83e8fc9fd28e)
 *These views are original Apple views, recreated using the library.*
 
+---
+
 On the wiki, you can find a lot of resources.
 
 - [Installation](https://github.com/mlbonniec/OnBoardingKit/wiki/Installation)
