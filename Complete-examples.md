@@ -43,7 +43,7 @@ struct ContentView: View {
   private let onBoarding: OnBoarding = TvPlusOnBoarding()
 
   var body: some View {
-    EmptyView()
+    Text("Hello, World")
       .sheet(isPresented: $isShown) {
         OnBoardingView(TvPlusOnBoarding()) {
           isShown = false
