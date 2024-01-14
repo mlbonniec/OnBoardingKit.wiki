@@ -128,7 +128,7 @@ struct ContentView: View {
 import OnBoardingKit
 import SwiftUI
 
-struct JournalOnBoardingView: OnBoarding {
+struct JournalOnBoarding: OnBoarding {
   var image: ImageStyle? {
     .banner(Image(.Banners.journal))
   }
@@ -166,7 +166,7 @@ import SwiftUI
 import OnBoardingKit
 
 struct ContentView: View {
-  private let onBoarding: OnBoarding = JournalOnBoardingView()
+  private let onBoarding: OnBoarding = JournalOnBoarding()
 
   var body: some View {
     OnBoardingView(onBoarding) {}
