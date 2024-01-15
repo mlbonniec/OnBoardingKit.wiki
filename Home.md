@@ -10,6 +10,6 @@ On the wiki, you can find a lot of resources.
 
 - [Installation](https://github.com/mlbonniec/OnBoardingKit/wiki/Installation)
 - [Configuration](https://github.com/mlbonniec/OnBoardingKit/wiki/Configuration)
-- [How to display ?](https://github.com/mlbonniec/OnBoardingKit/wiki/How-to-display-%3F)
+- [Display your configuration](https://github.com/mlbonniec/OnBoardingKit/wiki/Display-your-configuration)
 - [Minimal examples](https://github.com/mlbonniec/OnBoardingKit/wiki/Minimal-examples)
 - [Complete examples](https://github.com/mlbonniec/OnBoardingKit/wiki/Complete-examples)
