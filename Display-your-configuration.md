@@ -1,6 +1,8 @@
 You've 2 ways to display your on boarding view.
 
-## `presentOnBoarding()` modifier
+## View and Modifier
+
+### `presentOnBoarding()` modifier
 
 This modifier is an all-in-one OnBoardingView manager. This means that it'll handle the cache, to prevent displaying the view if it has already been presented to the user.
 
@@ -16,7 +18,7 @@ Text("Hello, World")
   .presentOnBoarding(MyAwesomeOnBoarding(), mode: .sheet, action: {})
 ```
 
-## `OnBoardingView` view
+### `OnBoardingView` view
 
 With this view, you've to manage yourself the system to show your view when needed (ex. on the first launch)  
 
@@ -28,3 +30,7 @@ With this view, you've to manage yourself the system to show your view when need
 ```swift
 OnBoardingView(MyAwesomeOnBoarding(), action: {})
 ```
+
+## Reset data store
+
+When using the `presentOnBoarding` modifier, the value used to display (or not) the view is kept private. However, the static method `OnBoardingKit.resetDatastore()` can be used to reset the on boarding datastore to its initial state.
