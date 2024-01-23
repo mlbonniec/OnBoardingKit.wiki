@@ -25,10 +25,11 @@ With this view, you've to manage yourself the system to show your view when need
 | Property | Type | Optional | Default value | Description |
 | -------- | ---- | -------- | ------------- | ----------- |
 | `onBoarding` | `OnBoarding` | No | `-` | Your on boarding struct. |
+| `animate` | `Bool` | Yes | `false` | Describe if the view should appear with an animation. |
 | `action` | `() -> Void` | Yes | `{}` | The callback action. |
 
 ```swift
-OnBoardingView(MyAwesomeOnBoarding(), action: {})
+OnBoardingView(MyAwesomeOnBoarding(), animate: true, action: {})
 ```
 
 ## Reset data store
