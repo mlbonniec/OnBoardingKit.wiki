@@ -16,10 +16,11 @@ To create an on boarding view, you've to create a struct that conforms to the `O
 
 This enum refers to the style of the image. Values contains one or two parameters, for the image and a potential aspect ratio.
 
-| Property | Image | Aspect Ratio | Default Aspect Ratio | Description |
-| -------- | ----- | ------------ | -------------------- | ----------- |
-| icon | Yes | No | - | An image with an icon format. |
-| banner | Yes | Yes | 1.1 | A full width image with an optional aspect ratio. |
+| Property | Description |
+| -------- | ----------- |
+| `appIcon` | An image with an icon format. |
+| `icon(Image)` | An image with an icon format. |
+| `banner(Image, CGFloat? = 1.1)` | A full width image with an optional aspect ratio. |
 
 ## `Feature` struct
 
