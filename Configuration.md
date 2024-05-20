@@ -18,7 +18,7 @@ This enum refers to the style of the image. Values contains one or two parameter
 
 | Property | Description |
 | -------- | ----------- |
-| `appIcon` | An image with an icon format. |
+| `appIcon` | The icon of the current application. |
 | `icon(Image)` | An image with an icon format. |
 | `banner(Image, CGFloat? = 1.1)` | A full width image with an optional aspect ratio. |
 
