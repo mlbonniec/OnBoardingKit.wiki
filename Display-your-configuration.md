@@ -32,6 +32,9 @@ With this view, you've to manage yourself the system to show your view when need
 OnBoardingView(MyAwesomeOnBoarding(), animate: true, action: {})
 ```
 
+> [!NOTE]
+> Once reduce motion is enabled on device, `y` translation will not be played, only the opacity transition will occurs.
+
 ## Reset data store
 
 When using the `presentOnBoarding` modifier, the value used to display (or not) the view is kept private. However, the static method `OnBoardingKit.resetDatastore()` can be used to reset the on boarding datastore to its initial state.
