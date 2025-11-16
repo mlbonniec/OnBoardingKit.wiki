@@ -31,6 +31,7 @@ This struct represent a row in the features list.
 | `image` | `Image` | Yes | `nil` | The icon on the left side of the text. |
 | `label` | `Text` | Yes | `nil` | A bold text representing the feature title. |
 | `description` | `Text` | No | - | The feature text description. |
+| `alignment` | `VerticalAlignment` | Yes | `.center` | The vertical alignment for the image and texts. |
 
 ## `Notice` struct
 
